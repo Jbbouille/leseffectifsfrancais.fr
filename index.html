@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combien pour 1 000 habitants ? La France face à l'Europe</title>
+<meta name="description" content="Policiers, juges, pompiers, enseignants, médecins, infirmiers : combien la France en compte par habitant, comparée aux autres pays d'Europe. Données Eurostat, sources vérifiables.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://leseffectifsfrancais.fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Combien pour 1 000 habitants ? La France face à l'Europe">
+<meta property="og:description" content="Policiers, juges, pompiers, enseignants, médecins : les effectifs de la France par habitant, comparés aux autres pays d'Europe. Sources vérifiables.">
+<meta property="og:url" content="https://leseffectifsfrancais.fr/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=26">
+</head>
+<body>
+
+<header class="wrap">
+  <h1>Combien pour<br>1 000 habitants&nbsp;?</h1>
+  <p class="sub">Policiers, juges, pompiers, militaires, enseignants, médecins, infirmiers, chercheurs&nbsp;: les effectifs
+  de la France rapportés à sa population, face aux autres pays d'Europe (Union européenne, Islande, Norvège, Suisse). Chaque ligne se déplie.</p>
+</header>
+
+<main class="wrap">
+
+  <div class="reglages">
+  <fieldset class="unites" id="unites">
+    <legend>Afficher les chiffres</legend>
+  </fieldset>
+  <fieldset class="unites coches" id="colonnes">
+    <legend>Dans la liste, ajouter</legend>
+  </fieldset>
+  <label class="tri"><span>Trier la liste</span> <select id="tri"></select></label>
+  </div>
+
+  <div class="deux">
+    <nav class="metiers" id="metiers" aria-label="Métiers"></nav>
+    <div class="poignee" id="poignee" role="separator" aria-orientation="vertical" tabindex="0"
+         aria-label="Largeur de la liste des métiers" title="Glisser pour élargir ou réduire la liste (double-clic : taille par défaut)"></div>
+
+    <section class="fiche" id="fiche" aria-live="polite">
+      <p class="retour"><a href="#metiers" id="retour">↑ Choisir un autre métier</a></p>
+      <p class="crumb" id="crumb"></p>
+      <h2 id="titre"></h2>
+      <fieldset class="unites sources" id="sources" hidden></fieldset>
+      <p class="resume" id="resume"></p>
+      <p class="src" id="src"></p>
+      <div class="national detail" id="detail" hidden></div>
+
+      <h3 id="t-pays"></h3>
+      <ol class="barres" id="barres"></ol>
+      <p class="src src-graphe" id="src-barres"></p>
+      <p class="cellule" id="cellule"></p>
+
+      <h3 id="t-evol">Évolution</h3>
+      <ul class="legende" id="legende"></ul>
+      <div class="evol" id="evol"></div>
+      <p class="src src-graphe" id="src-evol"></p>
+
+      <div class="caption" id="caption"></div>
+      <div class="national" id="national" hidden></div>
+    </section>
+  </div>
+
+</main>
+
+<footer class="wrap">
+  <p>
+    Données&nbsp;: Eurostat et autres organismes publics, cités sur chaque fiche.
+    Chaque chiffre est lu par un script dans les fichiers d'origine, jamais saisi à la main.
+  </p>
+  <p>
+    Site indépendant, sans affiliation avec Eurostat ni aucune administration.
+    Données extraites le <span id="maj"></span> ·
+    <a href="data/effectifs.json">Données (JSON)</a> ·
+    <a href="scripts/build_data.py">Script de collecte</a>.
+  </p>
+</footer>
+
+<script src="data/effectifs.js?v=26"></script>
+<script src="assets/app.js?v=26"></script>
+</body>
+</html>

@@ -1,0 +1,615 @@
+{
+ "source": {
+  "code": "CTIF-WFS-31",
+  "titre": "CTIF, Center of Fire Statistics — World Fire Statistics, rapport n° 31 (données 2024)",
+  "maj": "2026-06-23",
+  "vue": "https://www.ctif.org/world-fire-statistics",
+  "api": "https://www.ctif.org/sites/default/files/2026-06/CTIF_Report31_ERG.pdf",
+  "filtre": "PDF, tableau 1.13 « Statistics of fire services in the countries of the World in 2010-2024 (most recent data) », colonnes career / part time / volunt. / total ; même tableau des rapports n° 21 à 30 pour dater les chiffres"
+ },
+ "indicateurs": {
+  "pompiers_tous": {
+   "nom": "Pompiers, volontaires compris",
+   "definition": "Ensemble des sapeurs-pompiers déclarés au CTIF : professionnels à temps plein, temps partiel et volontaires (colonne « total » du tableau 1.13).",
+   "notes": [
+    "Chiffres déclarés par les correspondants nationaux du CTIF, sans définition harmonisée : selon les pays, les volontaires comptent tous les membres des corps ou associations (Autriche, Slovénie, Pologne, Allemagne) ou seulement les volontaires opérationnels.",
+    "Les pompiers à temps partiel rémunérés (colonne « part time » : Suède, Danemark, Norvège, Irlande, Finlande, Pays-Bas…) sont comptés dans le total mais ni dans les professionnels ni dans les volontaires.",
+    "Année reconstituée : le tableau donne « la donnée la plus récente » de 2010-2024 sans dater chaque pays. On retient l'année de référence du premier rapport CTIF (n° 21 à 31 relus) où le chiffre apparaît ; l'année réelle peut être antérieure d'un an ou deux. Drapeau « u » : chiffre déjà présent dans le plus ancien rapport relu (données de 2014 ou avant)."
+   ],
+   "series": {
+    "AT": {
+     "2024": {
+      "n": 304410,
+      "f": ""
+     }
+    },
+    "BE": {
+     "2023": {
+      "n": 17098,
+      "f": ""
+     }
+    },
+    "BG": {
+     "2024": {
+      "n": 10046,
+      "f": ""
+     }
+    },
+    "CH": {
+     "2024": {
+      "n": 77650,
+      "f": ""
+     }
+    },
+    "CY": {
+     "2022": {
+      "n": 1159,
+      "f": ""
+     }
+    },
+    "CZ": {
+     "2023": {
+      "n": 94616,
+      "f": ""
+     }
+    },
+    "DE": {
+     "2024": {
+      "n": 1087173,
+      "f": ""
+     }
+    },
+    "DK": {
+     "2022": {
+      "n": 6615,
+      "f": ""
+     }
+    },
+    "EE": {
+     "2024": {
+      "n": 4458,
+      "f": ""
+     }
+    },
+    "EL": {
+     "2022": {
+      "n": 17309,
+      "f": ""
+     }
+    },
+    "FI": {
+     "2022": {
+      "n": 18891,
+      "f": ""
+     }
+    },
+    "FR": {
+     "2022": {
+      "n": 253293,
+      "f": ""
+     }
+    },
+    "HR": {
+     "2023": {
+      "n": 63900,
+      "f": ""
+     }
+    },
+    "HU": {
+     "2024": {
+      "n": 25482,
+      "f": ""
+     }
+    },
+    "IE": {
+     "2016": {
+      "n": 4088,
+      "f": ""
+     }
+    },
+    "IT": {
+     "2014": {
+      "n": 48930,
+      "f": "u"
+     }
+    },
+    "LT": {
+     "2024": {
+      "n": 4560,
+      "f": ""
+     }
+    },
+    "LU": {
+     "2021": {
+      "n": 3898,
+      "f": ""
+     }
+    },
+    "LV": {
+     "2020": {
+      "n": 3237,
+      "f": ""
+     }
+    },
+    "NL": {
+     "2021": {
+      "n": 22492,
+      "f": ""
+     }
+    },
+    "NO": {
+     "2014": {
+      "n": 11870,
+      "f": "u"
+     }
+    },
+    "PL": {
+     "2022": {
+      "n": 535869,
+      "f": ""
+     }
+    },
+    "PT": {
+     "2023": {
+      "n": 30238,
+      "f": ""
+     }
+    },
+    "RO": {
+     "2021": {
+      "n": 87465,
+      "f": ""
+     }
+    },
+    "SE": {
+     "2023": {
+      "n": 15949,
+      "f": ""
+     }
+    },
+    "SI": {
+     "2024": {
+      "n": 176082,
+      "f": ""
+     }
+    },
+    "SK": {
+     "2024": {
+      "n": 83113,
+      "f": ""
+     }
+    }
+   }
+  },
+  "pompiers_pro": {
+   "nom": "Pompiers professionnels",
+   "definition": "Sapeurs-pompiers professionnels à temps plein (colonne « career »), militaires compris quand le pays les déclare (France).",
+   "notes": [
+    "Chiffres déclarés par les correspondants nationaux du CTIF, sans définition harmonisée : selon les pays, les volontaires comptent tous les membres des corps ou associations (Autriche, Slovénie, Pologne, Allemagne) ou seulement les volontaires opérationnels.",
+    "Année reconstituée : le tableau donne « la donnée la plus récente » de 2010-2024 sans dater chaque pays. On retient l'année de référence du premier rapport CTIF (n° 21 à 31 relus) où le chiffre apparaît ; l'année réelle peut être antérieure d'un an ou deux. Drapeau « u » : chiffre déjà présent dans le plus ancien rapport relu (données de 2014 ou avant).",
+    "Un tiret dans le tableau (non renseigné) n'est pas repris ; un zéro l'est."
+   ],
+   "series": {
+    "AT": {
+     "2024": {
+      "n": 2739,
+      "f": ""
+     }
+    },
+    "BE": {
+     "2023": {
+      "n": 6710,
+      "f": ""
+     }
+    },
+    "BG": {
+     "2024": {
+      "n": 6625,
+      "f": ""
+     }
+    },
+    "CH": {
+     "2024": {
+      "n": 1376,
+      "f": ""
+     }
+    },
+    "CY": {
+     "2022": {
+      "n": 764,
+      "f": ""
+     }
+    },
+    "CZ": {
+     "2023": {
+      "n": 13998,
+      "f": ""
+     }
+    },
+    "DE": {
+     "2024": {
+      "n": 59152,
+      "f": ""
+     }
+    },
+    "DK": {
+     "2022": {
+      "n": 1426,
+      "f": ""
+     }
+    },
+    "EE": {
+     "2024": {
+      "n": 1538,
+      "f": ""
+     }
+    },
+    "EL": {
+     "2022": {
+      "n": 13530,
+      "f": ""
+     }
+    },
+    "FI": {
+     "2022": {
+      "n": 3791,
+      "f": ""
+     }
+    },
+    "FR": {
+     "2022": {
+      "n": 54503,
+      "f": ""
+     }
+    },
+    "HR": {
+     "2023": {
+      "n": 4135,
+      "f": ""
+     }
+    },
+    "HU": {
+     "2024": {
+      "n": 7482,
+      "f": ""
+     }
+    },
+    "IE": {
+     "2016": {
+      "n": 2012,
+      "f": ""
+     }
+    },
+    "IT": {
+     "2014": {
+      "n": 28870,
+      "f": "u"
+     }
+    },
+    "LT": {
+     "2024": {
+      "n": 2977,
+      "f": ""
+     }
+    },
+    "LU": {
+     "2021": {
+      "n": 552,
+      "f": ""
+     }
+    },
+    "LV": {
+     "2020": {
+      "n": 2690,
+      "f": ""
+     }
+    },
+    "NL": {
+     "2021": {
+      "n": 3145,
+      "f": ""
+     }
+    },
+    "NO": {
+     "2014": {
+      "n": 3718,
+      "f": "u"
+     }
+    },
+    "PL": {
+     "2022": {
+      "n": 30349,
+      "f": ""
+     }
+    },
+    "PT": {
+     "2023": {
+      "n": 12263,
+      "f": ""
+     }
+    },
+    "RO": {
+     "2021": {
+      "n": 25632,
+      "f": ""
+     }
+    },
+    "SE": {
+     "2023": {
+      "n": 5055,
+      "f": ""
+     }
+    },
+    "SI": {
+     "2024": {
+      "n": 943,
+      "f": ""
+     }
+    },
+    "SK": {
+     "2024": {
+      "n": 4109,
+      "f": ""
+     }
+    }
+   }
+  },
+  "pompiers_volontaires": {
+   "nom": "Pompiers volontaires",
+   "definition": "Sapeurs-pompiers volontaires (colonne « volunt. »).",
+   "notes": [
+    "Chiffres déclarés par les correspondants nationaux du CTIF, sans définition harmonisée : selon les pays, les volontaires comptent tous les membres des corps ou associations (Autriche, Slovénie, Pologne, Allemagne) ou seulement les volontaires opérationnels.",
+    "Les pompiers à temps partiel rémunérés (colonne « part time » : Suède, Danemark, Norvège, Irlande, Finlande, Pays-Bas…) sont comptés dans le total mais ni dans les professionnels ni dans les volontaires.",
+    "Année reconstituée : le tableau donne « la donnée la plus récente » de 2010-2024 sans dater chaque pays. On retient l'année de référence du premier rapport CTIF (n° 21 à 31 relus) où le chiffre apparaît ; l'année réelle peut être antérieure d'un an ou deux. Drapeau « u » : chiffre déjà présent dans le plus ancien rapport relu (données de 2014 ou avant).",
+    "Un tiret dans le tableau (non renseigné) n'est pas repris ; un zéro l'est."
+   ],
+   "series": {
+    "AT": {
+     "2024": {
+      "n": 301671,
+      "f": ""
+     }
+    },
+    "BE": {
+     "2023": {
+      "n": 10388,
+      "f": ""
+     }
+    },
+    "BG": {
+     "2024": {
+      "n": 3421,
+      "f": ""
+     }
+    },
+    "CH": {
+     "2024": {
+      "n": 76274,
+      "f": ""
+     }
+    },
+    "CY": {
+     "2022": {
+      "n": 182,
+      "f": ""
+     }
+    },
+    "CZ": {
+     "2023": {
+      "n": 75236,
+      "f": ""
+     }
+    },
+    "DE": {
+     "2024": {
+      "n": 1028021,
+      "f": ""
+     }
+    },
+    "EE": {
+     "2024": {
+      "n": 2872,
+      "f": ""
+     }
+    },
+    "EL": {
+     "2022": {
+      "n": 3779,
+      "f": ""
+     }
+    },
+    "FI": {
+     "2022": {
+      "n": 11700,
+      "f": ""
+     }
+    },
+    "FR": {
+     "2022": {
+      "n": 198790,
+      "f": ""
+     }
+    },
+    "HR": {
+     "2023": {
+      "n": 58665,
+      "f": ""
+     }
+    },
+    "HU": {
+     "2024": {
+      "n": 18000,
+      "f": ""
+     }
+    },
+    "IE": {
+     "2016": {
+      "n": 0,
+      "f": ""
+     }
+    },
+    "IT": {
+     "2014": {
+      "n": 20060,
+      "f": "u"
+     }
+    },
+    "LT": {
+     "2024": {
+      "n": 1583,
+      "f": ""
+     }
+    },
+    "LU": {
+     "2021": {
+      "n": 3346,
+      "f": ""
+     }
+    },
+    "LV": {
+     "2020": {
+      "n": 547,
+      "f": ""
+     }
+    },
+    "NL": {
+     "2021": {
+      "n": 18258,
+      "f": ""
+     }
+    },
+    "PL": {
+     "2021": {
+      "n": 505520,
+      "f": ""
+     }
+    },
+    "PT": {
+     "2023": {
+      "n": 17975,
+      "f": ""
+     }
+    },
+    "RO": {
+     "2021": {
+      "n": 61833,
+      "f": ""
+     }
+    },
+    "SI": {
+     "2024": {
+      "n": 175139,
+      "f": ""
+     }
+    },
+    "SK": {
+     "2021": {
+      "n": 79004,
+      "f": ""
+     }
+    }
+   }
+  },
+  "pompiers_temps_partiel": {
+   "nom": "Pompiers à temps partiel",
+   "definition": "Sapeurs-pompiers à temps partiel rémunérés (colonne « part time »).",
+   "notes": [
+    "Chiffres déclarés par les correspondants nationaux du CTIF, sans définition harmonisée : selon les pays, les volontaires comptent tous les membres des corps ou associations (Autriche, Slovénie, Pologne, Allemagne) ou seulement les volontaires opérationnels.",
+    "Année reconstituée : le tableau donne « la donnée la plus récente » de 2010-2024 sans dater chaque pays. On retient l'année de référence du premier rapport CTIF (n° 21 à 31 relus) où le chiffre apparaît ; l'année réelle peut être antérieure d'un an ou deux. Drapeau « u » : chiffre déjà présent dans le plus ancien rapport relu (données de 2014 ou avant).",
+    "Un tiret dans le tableau (non renseigné) n'est pas repris ; un zéro l'est."
+   ],
+   "series": {
+    "BE": {
+     "2023": {
+      "n": 0,
+      "f": ""
+     }
+    },
+    "BG": {
+     "2024": {
+      "n": 0,
+      "f": ""
+     }
+    },
+    "CH": {
+     "2024": {
+      "n": 0,
+      "f": ""
+     }
+    },
+    "CY": {
+     "2022": {
+      "n": 213,
+      "f": ""
+     }
+    },
+    "CZ": {
+     "2023": {
+      "n": 5382,
+      "f": ""
+     }
+    },
+    "DK": {
+     "2022": {
+      "n": 5189,
+      "f": ""
+     }
+    },
+    "EE": {
+     "2024": {
+      "n": 48,
+      "f": ""
+     }
+    },
+    "FI": {
+     "2022": {
+      "n": 3400,
+      "f": ""
+     }
+    },
+    "HR": {
+     "2023": {
+      "n": 1100,
+      "f": ""
+     }
+    },
+    "IE": {
+     "2016": {
+      "n": 2076,
+      "f": ""
+     }
+    },
+    "NL": {
+     "2021": {
+      "n": 1089,
+      "f": ""
+     }
+    },
+    "NO": {
+     "2014": {
+      "n": 8152,
+      "f": "u"
+     }
+    },
+    "PT": {
+     "2023": {
+      "n": 0,
+      "f": ""
+     }
+    },
+    "SE": {
+     "2023": {
+      "n": 10894,
+      "f": ""
+     }
+    },
+    "SI": {
+     "2024": {
+      "n": 0,
+      "f": ""
+     }
+    }
+   }
+  }
+ }
+}

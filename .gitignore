@@ -1,0 +1,5 @@
+.cache/
+__pycache__/
+.idea/
+.DS_Store
+.claude/settings.local.json

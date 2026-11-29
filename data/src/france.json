@@ -1,0 +1,350 @@
+{
+ "national": {
+  "police": [
+   {
+    "organisme": "DGAFP",
+    "libelle": "Police nationale : policiers fonctionnaires des corps actifs (gardiens de la paix, brigadiers, officiers), hors commissaires, adjoints de sécurité et personnels administratifs, au 31 décembre",
+    "annee": 2024,
+    "n": 116786,
+    "titre": "Les caractéristiques et la localisation des postes de la fonction publique (Rapport annuel sur l'état de la fonction publique, édition 2026, données complémentaires)",
+    "vue": "https://www.fonction-publique.gouv.fr/toutes-les-publications/caracteristiques-et-localisation-des-postes-de-la-fonction-publique-en-2024-0",
+    "api": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_postes.zip",
+    "filtre": "fichier « ra2026_caracteristiques_postes_donnees_comp_FPE.xlsx », feuille « Figure 2 catégorie », somme (milliers) : B14 « Police (commandants) » + B21 « Police (capitaine et lieutenant) » + B32 « Brigadiers (yc chefs et majors) » + B33 « Gardiens de la paix »"
+   },
+   {
+    "organisme": "DGAFP",
+    "libelle": "Gendarmerie nationale : militaires et militaires volontaires employés par le ministère de l'Intérieur (gendarmes pour l'essentiel ; militaires de la sécurité civile compris), au 31 décembre",
+    "annee": 2024,
+    "n": 98917,
+    "titre": "Les caractéristiques et la localisation des postes de la fonction publique (Rapport annuel sur l'état de la fonction publique, édition 2026, données complémentaires)",
+    "vue": "https://www.fonction-publique.gouv.fr/toutes-les-publications/caracteristiques-et-localisation-des-postes-de-la-fonction-publique-en-2024-0",
+    "api": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_postes.zip",
+    "filtre": "fichier « ra2026_caracteristiques_postes_donnees_comp_FPE.xlsx », feuille « Figure 4 statut », cellule D11 (milliers), ligne « Intérieur et Outre-mer », colonne « Militaires et militaires volontaires »"
+   },
+   {
+    "organisme": "Intérieur",
+    "libelle": "Police municipale : agents de police municipale recensés par l'enquête annuelle auprès des communes et intercommunalités (hors ASVP et gardes champêtres)",
+    "annee": 2024,
+    "n": 28846,
+    "titre": "Police municipale : Effectifs par commune",
+    "vue": "https://www.data.gouv.fr/datasets/police-municipale-effectifs-par-commune",
+    "api": "https://static.data.gouv.fr/resources/police-municipale-effectifs-par-commune/20260212-085753/enquete-stats-pm-2024.ods",
+    "filtre": "fichier « Effectifs police municipale 2024.ods », 1re feuille, ligne 9 « TOTAL NATIONAL », colonne G « Nombre d’agents de police municipale »"
+   }
+  ],
+  "magistrats": [
+   {
+    "organisme": "Justice",
+    "libelle": "Juges professionnels (magistrats du siège) en fonction dans les juridictions judiciaires au 31 décembre : première instance, cours d'appel, Cour de cassation ; parquet non compris",
+    "annee": 2025,
+    "n": 6672,
+    "titre": "Références statistiques justice 2026, fiche 1.2 « Les juges, procureurs et personnels des juridictions »",
+    "vue": "https://www.justice.gouv.fr/documentation/etudes-et-statistiques/references-statistiques-justice-continu",
+    "api": "https://www.justice.gouv.fr/sites/default/files/2026-11/Stat_RSJ_Autres%201_2%202025_0.ods",
+    "filtre": "feuille « 1.2 fig1 », cellule F7, ligne « Juges professionnels », colonne 2025"
+   },
+   {
+    "organisme": "Justice",
+    "libelle": "Procureurs (magistrats du parquet) de l'ordre judiciaire, en équivalent temps plein au 31 décembre — non comptés par Eurostat parmi les juges",
+    "annee": 2025,
+    "n": 2314,
+    "titre": "Références statistiques justice 2026, fiche 1.2 « Les juges, procureurs et personnels des juridictions »",
+    "vue": "https://www.justice.gouv.fr/documentation/etudes-et-statistiques/references-statistiques-justice-continu",
+    "api": "https://www.justice.gouv.fr/sites/default/files/2026-11/Stat_RSJ_Autres%201_2%202025_0.ods",
+    "filtre": "feuille « 1.2 fig3 », cellule F6, ligne « Total », colonne 2025"
+   },
+   {
+    "organisme": "Justice",
+    "libelle": "Magistrats de l'ordre judiciaire (siège et parquet) du programme « Justice judiciaire », en équivalent temps plein",
+    "annee": 2024,
+    "n": 9989,
+    "titre": "Références statistiques justice 2025, fiche 1.1 « Le budget et les effectifs de la justice »",
+    "vue": "https://www.justice.gouv.fr/documentation/etudes-et-statistiques/references-statistiques-justice-2025",
+    "api": "https://www.justice.gouv.fr/sites/default/files/2026-01/Stat_RSJ_Autres_1_1%202024.ods",
+    "filtre": "feuille « 1_1 fig3 », cellule B7, ligne « Magistrat de l'ordre judiciaire »"
+   }
+  ],
+  "penitentiaire": [
+   {
+    "organisme": "Justice",
+    "libelle": "Ensemble des personnels de l'administration pénitentiaire (surveillance, insertion et probation, direction, administratifs et techniques), en équivalent temps plein",
+    "annee": 2024,
+    "n": 43949,
+    "titre": "Références statistiques justice 2025, fiche 1.1 « Le budget et les effectifs de la justice »",
+    "vue": "https://www.justice.gouv.fr/documentation/etudes-et-statistiques/references-statistiques-justice-2025",
+    "api": "https://www.justice.gouv.fr/sites/default/files/2026-01/Stat_RSJ_Autres_1_1%202024.ods",
+    "filtre": "feuille « 1_1 fig3 », cellule B10, ligne « Administration pénitentiaire »"
+   },
+   {
+    "organisme": "DGAFP",
+    "libelle": "Personnel de surveillance de l'administration pénitentiaire (fonctionnaires, hors corps de commandement et de direction), au 31 décembre",
+    "annee": 2024,
+    "n": 27452,
+    "titre": "Les caractéristiques et la localisation des postes de la fonction publique (Rapport annuel sur l'état de la fonction publique, édition 2026, données complémentaires)",
+    "vue": "https://www.fonction-publique.gouv.fr/toutes-les-publications/caracteristiques-et-localisation-des-postes-de-la-fonction-publique-en-2024-0",
+    "api": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_postes.zip",
+    "filtre": "fichier « ra2026_caracteristiques_postes_donnees_comp_FPE.xlsx », feuille « Figure 2 catégorie », somme (milliers) : B34 « Personnel surveillant de l'administration pén » + B38 « Personnel surveillant de l'administration pén »"
+   },
+   {
+    "organisme": "Justice",
+    "libelle": "Personnel de surveillance de l'administration pénitentiaire, en équivalent temps plein",
+    "annee": 2024,
+    "n": 28135,
+    "titre": "Références statistiques justice 2025, fiche 1.1 « Le budget et les effectifs de la justice »",
+    "vue": "https://www.justice.gouv.fr/documentation/etudes-et-statistiques/references-statistiques-justice-2025",
+    "api": "https://www.justice.gouv.fr/sites/default/files/2026-01/Stat_RSJ_Autres_1_1%202024.ods",
+    "filtre": "feuille « 1_1 fig3 », cellule B11, ligne « dont personnel de surveillance (C) »"
+   }
+  ],
+  "pompiers": [
+   {
+    "organisme": "DGSCGC",
+    "libelle": "Sapeurs-pompiers professionnels (civils, agents des SDIS) au 31 décembre, chiffre arrondi à la centaine",
+    "annee": 2024,
+    "n": 44000,
+    "titre": "Statistiques 2024 - DGSCGC (bilan statistique des services d'incendie et de secours)",
+    "vue": "https://www.interieur.gouv.fr/documentation/etudes-et-statistiques/statistiques-2024-dgscgc.html",
+    "api": "https://www.interieur.gouv.fr/documentation/etudes-et-statistiques/statistiques-2024-dgscgc.html",
+    "filtre": "texte de la page : « Au 31 décembre 2024, on dénombrait … dont : … sapeurs-pompiers professionnels »"
+   },
+   {
+    "organisme": "DGAFP",
+    "libelle": "Agents territoriaux de la filière incendie-secours (sapeurs-pompiers professionnels), tous statuts, emplois principaux au 31 décembre",
+    "annee": 2024,
+    "n": 44546,
+    "titre": "Les caractéristiques et la localisation des postes de la fonction publique (Rapport annuel sur l'état de la fonction publique, édition 2026, données complémentaires)",
+    "vue": "https://www.fonction-publique.gouv.fr/toutes-les-publications/caracteristiques-et-localisation-des-postes-de-la-fonction-publique-en-2024-0",
+    "api": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_postes.zip",
+    "filtre": "fichier « ra2026_caracteristiques_postes_donnees_comp_FPT.xlsx », feuille « Figure 1 filiere », cellule S31 (milliers), bloc « Total FPT », ligne « Incendie-secours », colonne « 2024 »"
+   },
+   {
+    "organisme": "DGSCGC",
+    "libelle": "Sapeurs-pompiers volontaires (non comptés par Eurostat) au 31 décembre, chiffre arrondi à la centaine",
+    "annee": 2024,
+    "n": 198900,
+    "titre": "Statistiques 2024 - DGSCGC (bilan statistique des services d'incendie et de secours)",
+    "vue": "https://www.interieur.gouv.fr/documentation/etudes-et-statistiques/statistiques-2024-dgscgc.html",
+    "api": "https://www.interieur.gouv.fr/documentation/etudes-et-statistiques/statistiques-2024-dgscgc.html",
+    "filtre": "texte de la page : « Au 31 décembre 2024, on dénombrait … dont : … sapeurs-pompiers volontaires »"
+   },
+   {
+    "organisme": "DGSCGC",
+    "libelle": "Sapeurs-pompiers militaires (brigade de Paris, marins-pompiers de Marseille, formations militaires de la sécurité civile) au 31 décembre, chiffre arrondi à la centaine",
+    "annee": 2024,
+    "n": 13500,
+    "titre": "Statistiques 2024 - DGSCGC (bilan statistique des services d'incendie et de secours)",
+    "vue": "https://www.interieur.gouv.fr/documentation/etudes-et-statistiques/statistiques-2024-dgscgc.html",
+    "api": "https://www.interieur.gouv.fr/documentation/etudes-et-statistiques/statistiques-2024-dgscgc.html",
+    "filtre": "texte de la page : « Au 31 décembre 2024, on dénombrait … dont : … militaires »"
+   }
+  ],
+  "militaires": [
+   {
+    "organisme": "Armées",
+    "libelle": "Militaires d'active sous plafond d'emplois du ministère des Armées, effectifs physiques au 31 décembre, hors gendarmerie",
+    "annee": 2025,
+    "n": 203741,
+    "titre": "Répartition des effectifs militaires et civils par sexe et âge, en 2025",
+    "vue": "https://www.data.gouv.fr/datasets/repartition-des-effectifs-militaires-et-civils-par-sexe-et-age-en-2025",
+    "api": "https://static.data.gouv.fr/resources/repartition-des-effectifs-militaires-et-civils-par-sexe-et-age-en-2025/20261105-102412/10-maj2026-repartition-des-effectifs-militaires-et-civils-par-sexe-et-age.xls",
+    "filtre": "feuille « militaires et civils », cellule D55, ligne « TOTAL », colonne « Ensemble des MILITAIRES – TOTAL »"
+   },
+   {
+    "organisme": "Insee",
+    "libelle": "Militaires employés par le ministère des Armées (hors gendarmes), postes principaux au 31 décembre, France hors Mayotte",
+    "annee": 2024,
+    "n": 211000,
+    "titre": "L'emploi dans la fonction publique (Insee Première n° 2094)",
+    "vue": "https://www.insee.fr/fr/statistiques/8732435",
+    "api": "https://www.insee.fr/fr/statistiques/fichier/8732435/IP2094.xlsx",
+    "filtre": "feuille « Tableau complémentaire 2 », cellule C12 (milliers), ligne « Armées (militaires) »"
+   },
+   {
+    "organisme": "Armées",
+    "libelle": "Réserve opérationnelle de 1er niveau : réservistes sous engagement à servir dans la réserve (ESR) du ministère des Armées, effectifs physiques, hors gendarmerie",
+    "annee": 2025,
+    "n": 48736,
+    "titre": "Evolution des effectifs de réservistes sous ESR par catégorie sur 23 ans",
+    "vue": "https://www.data.gouv.fr/datasets/evolution-des-effectifs-de-reservistes-sous-esr-par-categorie-sur-23-ans",
+    "api": "https://static.data.gouv.fr/resources/evolution-des-effectifs-de-reservistes-sous-esr-par-categorie-sur-23-ans/20261008-091841/1-maj2026-evolution-de-la-repartition-des-reservistes-sous-esr-par-categorie-sur-23-ans.xls",
+    "filtre": "feuille « Réserve opérationnelle », cellule H28, ligne 2025, colonne « TOTAL (hors gendarmerie) – effectif »"
+   }
+  ],
+  "medecins": [
+   {
+    "organisme": "DREES",
+    "libelle": "Médecins inscrits à l'ordre et en activité au 1er janvier, tous modes d'exercice (répertoire RPPS), France entière",
+    "annee": 2026,
+    "n": 242185,
+    "titre": "La démographie des professionnels de santé depuis 2012",
+    "vue": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/",
+    "api": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/la-demographie-des-professionnels-de-sante-depuis-2012/attachments/medecins_rpps_2012_2026xlsx",
+    "filtre": "classeur « Médecins RPPS 2012-2026.xlsx », feuille « Effectifs », ligne 2 (0-France entière ; 00-Ensemble ; 000-Ensemble ; 00-Ensemble ; 00-Ensemble ; 0-Ensemble ; 00-Ensemble ; 0-Ensemble), colonne W (effectif_2026)"
+   }
+  ],
+  "infirmiers": [
+   {
+    "organisme": "DREES",
+    "libelle": "Infirmiers salariés (cadres de santé et infirmiers spécialisés compris) en poste principal au 31 décembre, personnes physiques, France hors Mayotte",
+    "annee": 2023,
+    "n": 508790,
+    "titre": "La démographie des professionnels de santé depuis 2012",
+    "vue": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/",
+    "api": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/la-demographie-des-professionnels-de-sante-depuis-2012/attachments/infirmieres_salariees_bts_2013_2023xlsx",
+    "filtre": "classeur « Infirmières salariées BTS 2013-2023.xlsx », feuille « Effectifs », ligne 2 (00-France entière (hors Mayotte) ; 00-France entière (hors Mayotte) ; 0-Ensemble ; 0-Ensemble ; 0-Ensemble ; 00-Ensemble), colonne Q (effectif_2023)"
+   },
+   {
+    "organisme": "DREES",
+    "libelle": "Infirmiers libéraux (ou mixtes) ayant facturé au moins un soin dans l'année, France hors Mayotte",
+    "annee": 2023,
+    "n": 98854,
+    "titre": "La démographie des professionnels de santé depuis 2012",
+    "vue": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/",
+    "api": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/la-demographie-des-professionnels-de-sante-depuis-2012/attachments/infirmieres_liberales_snds_2012_2023xlsx",
+    "filtre": "classeur « Infirmières libérales SNDS 2012-2023.xlsx », feuille « Effectifs », ligne 2 (00 - Ensemble ; 00 - Ensemble ; 0 - Ensemble ; 00 - Ensemble), colonne P (effectif_2023)"
+   }
+  ],
+  "sages_femmes": [
+   {
+    "organisme": "DREES",
+    "libelle": "Sages-femmes inscrites à l'ordre et en activité au 1er janvier, tous modes d'exercice (répertoire RPPS), France entière",
+    "annee": 2026,
+    "n": 26428,
+    "titre": "La démographie des professionnels de santé depuis 2012",
+    "vue": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/",
+    "api": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/la-demographie-des-professionnels-de-sante-depuis-2012/attachments/sages_femmes_rpps_2012_2026xlsx",
+    "filtre": "classeur « Sages-femmes RPPS 2012-2026.xlsx », feuille « Effectifs », ligne 2 (0-France entière ; 00-Ensemble ; 000-Ensemble ; 00-Ensemble ; 0-Ensemble ; 00-Ensemble ; 0-Ensemble), colonne V (effectif_2026)"
+   }
+  ],
+  "dentistes": [
+   {
+    "organisme": "DREES",
+    "libelle": "Chirurgiens-dentistes inscrits à l'ordre et en activité au 1er janvier, tous modes d'exercice (répertoire RPPS), France entière",
+    "annee": 2026,
+    "n": 48690,
+    "titre": "La démographie des professionnels de santé depuis 2012",
+    "vue": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/",
+    "api": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/la-demographie-des-professionnels-de-sante-depuis-2012/attachments/chirurgiens_dentistes_rpps_2012_2026xlsx",
+    "filtre": "classeur « Chirurgiens-dentistes RPPS 2012-2026.xlsx », feuille « Effectifs », ligne 2 (0-France entière ; 00-Ensemble ; 000-Ensemble ; 00-Ensemble ; 0-Ensemble ; 00-Ensemble ; 0-Ensemble), colonne V (effectif_2026)"
+   }
+  ],
+  "pharmaciens": [
+   {
+    "organisme": "DREES",
+    "libelle": "Pharmaciens inscrits à l'ordre et en activité au 1er janvier, tous modes d'exercice (répertoire RPPS), France entière",
+    "annee": 2026,
+    "n": 75335,
+    "titre": "La démographie des professionnels de santé depuis 2012",
+    "vue": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/",
+    "api": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/la-demographie-des-professionnels-de-sante-depuis-2012/attachments/pharmaciens_rpps_2012_2026xlsx",
+    "filtre": "classeur « Pharmaciens RPPS 2012-2026.xlsx », feuille « Effectifs », ligne 2 (0-France entière ; 00-Ensemble ; 000-Ensemble ; 00-Ensemble ; 0-Ensemble ; 00-Ensemble ; 0-Ensemble), colonne V (effectif_2026)"
+   }
+  ],
+  "kines": [
+   {
+    "organisme": "DREES",
+    "libelle": "Masseurs-kinésithérapeutes inscrits à l'ordre et en activité au 1er janvier, tous modes d'exercice (répertoire RPPS), France entière ; salariés recalés sur l'enquête SAE",
+    "annee": 2026,
+    "n": 111384,
+    "titre": "La démographie des professionnels de santé depuis 2012",
+    "vue": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/",
+    "api": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/la-demographie-des-professionnels-de-sante-depuis-2012/attachments/kinesitherapeutes_rpps_2017_2026xlsx",
+    "filtre": "classeur « Kinésithérapeutes RPPS 2017-2026.xlsx », feuille « Effectifs », ligne 2 (0-France entière ; 00-Ensemble ; 000-Ensemble ; 00-Ensemble ; 0-Ensemble ; 00-Ensemble ; 0-Ensemble), colonne Q (effectif_2026)"
+   }
+  ],
+  "ens_maternelle": [
+   {
+    "organisme": "DEPP",
+    "libelle": "Enseignants du premier degré, maternelle et élémentaire confondues (non ventilé) : personnes physiques des corps enseignants en activité au 30 novembre, public et privé sous contrat",
+    "annee": 2025,
+    "n": 400512,
+    "titre": "Panorama statistique des personnels de l'enseignement scolaire 2025-2026, chapitre 2, tableau 2.1 « Répartition des enseignants des secteurs public et privé sous contrat, par degré »",
+    "vue": "https://www.education.gouv.fr/depp/panorama-statistique-des-personnels-de-l-enseignement-scolaire-2025-2026-504389",
+    "api": "https://www.education.gouv.fr/sites/default/files/document/chapitre-2-les-enseignants-520474.xlsx",
+    "filtre": "feuille « 2.1 », cellule D36, bloc « Ensemble premier degré public et privé », ligne « Ensemble », colonne « Effectifs »"
+   }
+  ],
+  "ens_primaire": [
+   {
+    "organisme": "DEPP",
+    "libelle": "Enseignants du premier degré, maternelle et élémentaire confondues (non ventilé) : personnes physiques des corps enseignants en activité au 30 novembre, public et privé sous contrat",
+    "annee": 2025,
+    "n": 400512,
+    "titre": "Panorama statistique des personnels de l'enseignement scolaire 2025-2026, chapitre 2, tableau 2.1 « Répartition des enseignants des secteurs public et privé sous contrat, par degré »",
+    "vue": "https://www.education.gouv.fr/depp/panorama-statistique-des-personnels-de-l-enseignement-scolaire-2025-2026-504389",
+    "api": "https://www.education.gouv.fr/sites/default/files/document/chapitre-2-les-enseignants-520474.xlsx",
+    "filtre": "feuille « 2.1 », cellule D36, bloc « Ensemble premier degré public et privé », ligne « Ensemble », colonne « Effectifs »"
+   }
+  ],
+  "ens_secondaire": [
+   {
+    "organisme": "DEPP",
+    "libelle": "Enseignants du second degré (collèges et lycées) : personnes physiques des corps enseignants en activité au 30 novembre, public et privé sous contrat",
+    "annee": 2025,
+    "n": 488303,
+    "titre": "Panorama statistique des personnels de l'enseignement scolaire 2025-2026, chapitre 2, tableau 2.1 « Répartition des enseignants des secteurs public et privé sous contrat, par degré »",
+    "vue": "https://www.education.gouv.fr/depp/panorama-statistique-des-personnels-de-l-enseignement-scolaire-2025-2026-504389",
+    "api": "https://www.education.gouv.fr/sites/default/files/document/chapitre-2-les-enseignants-520474.xlsx",
+    "filtre": "feuille « 2.1 », cellule D39, bloc « Ensemble second degré public et privé », ligne « Ensemble », colonne « Effectifs »"
+   }
+  ],
+  "ens_superieur": [
+   {
+    "organisme": "MESR",
+    "libelle": "Enseignants titulaires de l'enseignement supérieur public : professeurs des universités, maîtres de conférences et assimilés, enseignants du second degré affectés dans le supérieur (établissements sous tutelle du ministère), année universitaire 2024-25",
+    "annee": 2024,
+    "n": 67829,
+    "titre": "Les enseignants titulaires de l'enseignement supérieur public (national)",
+    "vue": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-enseignants-titulaires-esr-public-national/information/",
+    "api": "https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-titulaires-esr-public-national/records?select=sum%28effectif%29+as+n&group_by=rentree%2Cannee_universitaire&order_by=rentree+desc&limit=1",
+    "filtre": "somme du champ « effectif » pour la rentrée la plus récente (2024)"
+   },
+   {
+    "organisme": "MESR",
+    "libelle": "Enseignants non permanents de l'enseignement supérieur public, hors santé : doctorants contractuels (avec ou sans service d'enseignement), ATER, associés, invités, lecteurs, contractuels, année universitaire 2024-25",
+    "annee": 2024,
+    "n": 34797,
+    "titre": "Les enseignants non permanents des établissements publics de l'enseignement supérieur",
+    "vue": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-enseignants-nonpermanents-esr-public/information/",
+    "api": "https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-nonpermanents-esr-public/records?select=sum%28effectif%29+as+n&group_by=rentree%2Cannee_universitaire&order_by=rentree+desc&limit=1",
+    "filtre": "somme du champ « effectif » pour la rentrée la plus récente (2024)"
+   }
+  ],
+  "emploi_public": [
+   {
+    "organisme": "Insee",
+    "libelle": "Agents des trois versants de la fonction publique (État, territoriale, hospitalière), postes principaux au 31 décembre, contrats aidés compris, France hors Mayotte",
+    "annee": 2024,
+    "n": 5876700,
+    "titre": "L'emploi dans la fonction publique (Insee Première n° 2094)",
+    "vue": "https://www.insee.fr/fr/statistiques/8732435",
+    "api": "https://www.insee.fr/fr/statistiques/fichier/8732435/IP2094.xlsx",
+    "filtre": "feuille « Figure 1 », cellule D9 (milliers), ligne « Ensemble de la fonction publique », colonne « 2024, y compris contrats aidés »"
+   }
+  ],
+  "mil_reserve": [
+   {
+    "organisme": "Armées",
+    "libelle": "Réserve opérationnelle de 1er niveau : réservistes sous engagement à servir dans la réserve (ESR) du ministère des Armées, effectifs physiques, hors gendarmerie",
+    "annee": 2025,
+    "n": 48736,
+    "titre": "Evolution des effectifs de réservistes sous ESR par catégorie sur 23 ans",
+    "vue": "https://www.data.gouv.fr/datasets/evolution-des-effectifs-de-reservistes-sous-esr-par-categorie-sur-23-ans",
+    "api": "https://static.data.gouv.fr/resources/evolution-des-effectifs-de-reservistes-sous-esr-par-categorie-sur-23-ans/20261008-091841/1-maj2026-evolution-de-la-repartition-des-reservistes-sous-esr-par-categorie-sur-23-ans.xls",
+    "filtre": "feuille « Réserve opérationnelle », cellule H28, ligne 2025, colonne « TOTAL (hors gendarmerie) – effectif »"
+   }
+  ],
+  "mil_civils": [
+   {
+    "organisme": "Armées",
+    "libelle": "Personnels civils sous plafond d'emplois du ministère des Armées, effectifs physiques au 31 décembre, hors DGSE, vacataires et aumôniers",
+    "annee": 2025,
+    "n": 60416,
+    "titre": "Répartition des effectifs militaires et civils par sexe et âge, en 2025",
+    "vue": "https://www.data.gouv.fr/datasets/repartition-des-effectifs-militaires-et-civils-par-sexe-et-age-en-2025",
+    "api": "https://static.data.gouv.fr/resources/repartition-des-effectifs-militaires-et-civils-par-sexe-et-age-en-2025/20261105-102412/10-maj2026-repartition-des-effectifs-militaires-et-civils-par-sexe-et-age.xls",
+    "filtre": "feuille « militaires et civils », cellule I59, ligne « TOTAL », colonne « Ensemble des CIVILS – TOTAL »"
+   }
+  ]
+ }
+}
